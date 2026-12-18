@@ -1,0 +1,123 @@
+{
+ "cost_zero": {
+  "personal_profit": 122.00416605649217,
+  "personal_cs": 0.0,
+  "personal_ts": 122.00416605649217,
+  "menu_profit": 106.78877326327762,
+  "menu_cs": 13.675338073302079,
+  "menu_ts": 120.46411133657969,
+  "single_profit": 103.41389880143785,
+  "single_cs": 16.67755205842291,
+  "single_ts": 120.09145085986076,
+  "share_single_excludes": 0.003789977955313308,
+  "share_both_lose_under_single": 0.003789977955313308,
+  "single_fare_if_pool": 207.1737063015104,
+  "single_fare_if_exclude": 195.71268271732575,
+  "share_travellers_flying_under_single": 0.9985074772058073,
+  "cells": 51196,
+  "by_late_share_quintile": {
+   "0": {
+    "late_share": 0.266,
+    "share_exclude": 0.0
+   },
+   "1": {
+    "late_share": 0.37,
+    "share_exclude": 0.0
+   },
+   "2": {
+    "late_share": 0.449,
+    "share_exclude": 0.001
+   },
+   "3": {
+    "late_share": 0.529,
+    "share_exclude": 0.005
+   },
+   "4": {
+    "late_share": 0.649,
+    "share_exclude": 0.013
+   }
+  },
+  "share_exclude_by_carrier_group": {
+   "ULCC": 0.014,
+   "network": 0.001,
+   "other": 0.004
+  }
+ },
+ "cost_fuel_consistent": {
+  "personal_profit": 85.43382638419362,
+  "personal_cs": 0.0,
+  "personal_ts": 85.43382638419362,
+  "menu_profit": 69.63194831425642,
+  "menu_cs": 14.197828465100388,
+  "menu_ts": 83.82977677935682,
+  "single_profit": 66.34742578202486,
+  "single_cs": 15.604520102460368,
+  "single_ts": 81.95194588448523,
+  "share_single_excludes": 0.08422967085436306,
+  "share_both_lose_under_single": 0.08422967085436306,
+  "single_fare_if_pool": 218.43286981511892,
+  "single_fare_if_exclude": 284.7961182040942,
+  "share_travellers_flying_under_single": 0.9567823664446768,
+  "cells": 38462,
+  "share_cells_consistent": 0.8458933660489898
+ },
+ "closure_by_cost": {
+  "cells_with_fuel_cost": 46906,
+  "rows": [
+   {
+    "cost": "zero",
+    "mean_cost": 0.0,
+    "share_passengers_kept": 1.0,
+    "closed_share_kept": 0.0037054224060104695,
+    "closed_and_kept_share_of_all": 0.0037054224060104695,
+    "closed_share_all": 0.0037054224060104695,
+    "cells_kept": 46906
+   },
+   {
+    "cost": "half_fuel",
+    "mean_cost": 22.767061357582474,
+    "share_passengers_kept": 0.9812946726014902,
+    "closed_share_kept": 0.025888485484259614,
+    "closed_and_kept_share_of_all": 0.02540423288742497,
+    "closed_share_all": 0.04410956028593478,
+    "cells_kept": 45615
+   },
+   {
+    "cost": "fuel",
+    "mean_cost": 45.53412271516495,
+    "share_passengers_kept": 0.8458933660489898,
+    "closed_share_kept": 0.08422967085436306,
+    "closed_and_kept_share_of_all": 0.07124931980019565,
+    "closed_share_all": 0.2253559537512059,
+    "cells_kept": 38462
+   },
+   {
+    "cost": "1.5x_fuel",
+    "mean_cost": 68.30118407274742,
+    "share_passengers_kept": 0.6038970531192975,
+    "closed_share_kept": 0.1547483502056783,
+    "closed_and_kept_share_of_all": 0.09345207266428215,
+    "closed_share_all": 0.4895550195449846,
+    "cells_kept": 29239
+   },
+   {
+    "cost": "twice_fuel",
+    "mean_cost": 91.0682454303299,
+    "share_passengers_kept": 0.3948103773023847,
+    "closed_share_kept": 0.21403204862267414,
+    "closed_and_kept_share_of_all": 0.08450207387152033,
+    "closed_share_all": 0.6896916965691356,
+    "cells_kept": 21332
+   },
+   {
+    "cost": "fuel_plus_20",
+    "mean_cost": 65.53412271516495,
+    "share_passengers_kept": 0.6074089992117689,
+    "closed_share_kept": 0.18943445789069963,
+    "closed_and_kept_share_of_all": 0.11506419448361384,
+    "closed_share_all": 0.5076551952718449,
+    "cells_kept": 29173
+   }
+  ]
+ }
+}

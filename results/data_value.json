@@ -1,0 +1,28 @@
+{
+ "cells": 51196,
+ "mean_fare": 213.57754652655524,
+ "composition": {
+  "overall_mean": {
+   "cells": 51196,
+   "per_traveller": 0.3953353026889386,
+   "share_of_mean_fare": 0.0018510152828250812,
+   "per_carrier_route_month_median": 775.0203069612546,
+   "per_carrier_route_month_mean": 3242.6712040859434
+  },
+  "carrier_month_distance_mean": {
+   "cells": 51101,
+   "per_traveller": 0.21850737044310328,
+   "share_of_mean_fare": 0.0010230821263598282,
+   "per_carrier_route_month_median": 331.2730523557935,
+   "per_carrier_route_month_mean": 1794.634729844216
+  },
+  "carrier_route_mean": {
+   "cells": 50794,
+   "per_traveller": 0.07740997993702577,
+   "share_of_mean_fare": 0.00036244437299686355,
+   "per_carrier_route_month_median": 121.3923181676977,
+   "per_carrier_route_month_mean": 638.4943379524792
+  }
+ },
+ "type_revealing_per_traveller": 15.215392793214521
+}

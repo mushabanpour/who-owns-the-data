@@ -1,0 +1,100 @@
+{
+ "months": 8,
+ "DL": {
+  "coef": 0.08647862244915425,
+  "se_route": 0.4660784570738533,
+  "se_route_and_month": 1.0080287095570586,
+  "routes_in_sample": 281,
+  "routes_identifying": 243,
+  "log_late_fare": {
+   "coef": 0.016495762798933916,
+   "se_route": 0.004255167421928296,
+   "se_route_and_month": 0.0108742963727546
+  },
+  "log_advance_fare": {
+   "coef": 0.022054901631689456,
+   "se_route": 0.006617318643381628,
+   "se_route_and_month": 0.027332121254527286
+  }
+ },
+ "AA": {
+  "coef": 2.4494939951931824,
+  "se_route": 0.44297186553702667,
+  "se_route_and_month": 0.853421646712918,
+  "routes_in_sample": 375,
+  "routes_identifying": 319,
+  "log_late_fare": {
+   "coef": 0.004739344970876232,
+   "se_route": 0.0034200928963614616,
+   "se_route_and_month": 0.006219493248877875
+  },
+  "log_advance_fare": {
+   "coef": -0.031540852669370366,
+   "se_route": 0.005134460028172818,
+   "se_route_and_month": 0.008025221734217889
+  }
+ },
+ "UA": {
+  "coef": -2.7723739044995086,
+  "se_route": 0.4557812146181088,
+  "se_route_and_month": 1.4102423539841689,
+  "routes_in_sample": 263,
+  "routes_identifying": 235,
+  "log_late_fare": {
+   "coef": -0.020031600109968156,
+   "se_route": 0.003880046149337107,
+   "se_route_and_month": 0.008680103122046067
+  },
+  "log_advance_fare": {
+   "coef": 0.006408788211360322,
+   "se_route": 0.006064940447809995,
+   "se_route_and_month": 0.017818575930060778
+  }
+ },
+ "WN": {
+  "coef": -0.5413578735711085,
+  "se_route": 0.4074586324455371,
+  "se_route_and_month": 1.6249648690188432,
+  "routes_in_sample": 279,
+  "routes_identifying": 244,
+  "log_late_fare": {
+   "coef": -0.003405574600518494,
+   "se_route": 0.003818718232888809,
+   "se_route_and_month": 0.009111008446817816
+  },
+  "log_advance_fare": {
+   "coef": 0.011714341037302302,
+   "se_route": 0.0055757275313211545,
+   "se_route_and_month": 0.04245721817334776
+  }
+ },
+ "personal_fares_for_a_share_of_buyers": {
+  "cells": 1945,
+  "fitted_rent_menu": 37.51091926836501,
+  "late_buyers": {
+   "0.1": {
+    "fitted_rent": 38.50526566417297,
+    "true_mean_rent": 33.759827341528506
+   },
+   "0.25": {
+    "fitted_rent": 39.96416140977682,
+    "true_mean_rent": 28.133189451273758
+   },
+   "0.5": {
+    "fitted_rent": 42.31394120894284,
+    "true_mean_rent": 18.755459634182504
+   }
+  },
+  "advance_buyers": {
+   "0.1": {
+    "fitted_rent": 36.77763841134763
+   },
+   "0.25": {
+    "fitted_rent": 35.573475697654395
+   },
+   "0.5": {
+    "fitted_rent": 33.29201102599412
+   }
+  }
+ }
+}

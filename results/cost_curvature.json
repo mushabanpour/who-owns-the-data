@@ -1,0 +1,52 @@
+[
+ {
+  "gamma": 1.5,
+  "rent_late_buyer": 17.74737747166233,
+  "rent_share_of_late_fare": 0.06587682065523051,
+  "fare_personal_advance": 207.58031853845668,
+  "fare_personal_late": 280.5178183382038,
+  "consumer_surplus_per_traveller": 7.3339435942091304,
+  "cells": 51196,
+  "max_relative_fit_error": 8.21735498826373e-15
+ },
+ {
+  "gamma": 2.0,
+  "rent_late_buyer": 33.17728276113036,
+  "rent_share_of_late_fare": 0.12294049673577111,
+  "fare_personal_advance": 206.81129293497239,
+  "fare_personal_late": 295.9477236276719,
+  "consumer_surplus_per_traveller": 13.675338073302079,
+  "cells": 51196,
+  "max_relative_fit_error": 6.500078586346779e-15
+ },
+ {
+  "gamma": 3.0,
+  "rent_late_buyer": 59.213161352745665,
+  "rent_share_of_late_fare": 0.21873795700712279,
+  "fare_personal_advance": 205.82354100613816,
+  "fare_personal_late": 321.98360221928726,
+  "consumer_surplus_per_traveller": 24.284073703150593,
+  "cells": 51196,
+  "max_relative_fit_error": 5.885550960887133e-15
+ },
+ {
+  "gamma": 4.0,
+  "rent_late_buyer": 80.67728964014321,
+  "rent_share_of_late_fare": 0.2971870054883874,
+  "fare_personal_advance": 205.26496699152864,
+  "fare_personal_late": 343.44773050668476,
+  "consumer_surplus_per_traveller": 32.92446702664022,
+  "cells": 51196,
+  "max_relative_fit_error": 4.597727399135189e-15
+ },
+ {
+  "gamma": 5.0,
+  "rent_late_buyer": 98.82893654682803,
+  "rent_share_of_late_fare": 0.3630994853902752,
+  "fare_personal_advance": 204.9594329929996,
+  "fare_personal_late": 361.59937741336955,
+  "consumer_surplus_per_traveller": 40.140815548165854,
+  "cells": 51196,
+  "max_relative_fit_error": 5.2511660677465474e-15
+ }
+]

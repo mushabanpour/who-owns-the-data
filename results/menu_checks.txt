@@ -1,0 +1,26 @@
+log_tL on late share (carrier-route and month FE): -0.287 (se 0.030)
+log_tH on late share (carrier-route and month FE): -0.823 (se 0.020)
+Delta x end, rent_H    :   0.0865 (se 0.4661)  routes 281
+Delta x end, rent_share:  -0.0012 (se 0.0014)  routes 281
+Delta x end, pi_H      :  -0.0014 (se 0.0031)  routes 281
+Delta x end, log_tH    :   0.0165 (se 0.0043)  routes 281
+Delta x end, log_tL    :   0.0221 (se 0.0066)  routes 281
+DL   period
+0.0  base      29.34
+     end       31.56
+1.0  base      34.61
+     end       36.56
+dtype: float64
+          coef            se       
+outcome   pi_H rent_H   pi_H rent_H
+ym                                 
+202510   0.005  0.225  0.003  0.582
+202511   0.021 -2.653  0.004  0.606
+202512  -0.005  0.718  0.004  0.698
+202601  -0.013  1.386  0.004  0.642
+202602  -0.014  1.056  0.004  0.688
+202603  -0.021  2.870  0.005  0.764
+202604  -0.017  3.412  0.004  0.795
+202605  -0.029  5.690  0.004  0.729
+202606  -0.038  6.037  0.004  0.788
+202607  -0.035  4.351  0.004  0.752

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the panels, please cite the paper."
+title: "Replication code for: Who Owns the Data? Price Personalization as Comparison, with Evidence from Airline Fares"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/mushabanpour/who-owns-the-data"
+authors:
+  - family-names: Shabanpour
+    given-names: Muhammad
+    affiliation: "Department of Economics, Northeastern University"
+    orcid: "https://orcid.org/0009-0005-4737-5808"
+  - family-names: Shoeibi
+    given-names: Mehrdad
+    affiliation: "Department of Industrial Engineering and Management Systems, University of Central Florida"
+    orcid: "https://orcid.org/0009-0006-5470-0397"
+preferred-citation:
+  type: unpublished
+  title: "Who Owns the Data? Price Personalization as Comparison, with Evidence from Airline Fares"
+  authors:
+    - family-names: Shabanpour
+      given-names: Muhammad
+    - family-names: Shoeibi
+      given-names: Mehrdad
+  year: 2026
